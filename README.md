@@ -1,2 +1,2 @@
-# blog_site2025
+# blog_site
 blog site in django
